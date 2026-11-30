@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fff8fc" />
+    <title>Reto de Pilates en Casa 50+ BIO</title>
+    <meta
+      name="description"
+      content="Reto de pilates en casa para mujeres mayores de 50 años."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --paper: #fff8fc;
+        --ink: #351043;
+        --magenta: #e10d7e;
+        --purple: #92279d;
+        --plum: #43105b;
+        --line: #eedcef;
+        --font-body: "Inter", Arial, sans-serif;
+        --font-heading: "Montserrat", Arial, sans-serif;
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font: 16px/1.55 var(--font-body);
+      }
+      img { display: block; max-width: 100%; }
+      .page {
+        width: min(100% - 32px, 544px);
+        margin-inline: auto;
+        padding: 22px 0 56px;
+      }
+      .brand {
+        display: flex;
+        justify-content: center;
+        margin: 0 auto 20px;
+      }
+      .brand-logo { display: grid; justify-items: center; color: #9b36aa; line-height: 1; text-align: center; }
+      .brand-kicker { font-size: 11px; letter-spacing: .25em; }
+      .brand-name { margin-top: 4px; color: #4a1555; font-family: var(--font-heading); font-size: 21px; font-weight: 500; letter-spacing: .18em; }
+      .brand-sub { margin-top: 3px; font-size: 9px; letter-spacing: .34em; }
+      .brand-age { margin-top: 8px; color: var(--purple); font-family: var(--font-heading); font-size: 23px; }
+      section { margin: 0 0 28px; }
+      h1, h2, h3 {
+        margin: 0;
+        font-family: var(--font-heading);
+        line-height: 1.2;
+      }
+      h1 { font-size: clamp(23px, 5.6vw, 30px); font-weight: 800; }
+      h2 { color: var(--plum); font-size: clamp(22px, 5vw, 28px); font-weight: 700; }
+      h3 { font-size: 20px; font-weight: 700; }
+      p { margin: 0; }
+      .center { text-align: center; }
+      .intro h1 { display: grid; gap: 5px; text-align: center; }
+      .intro h1 .first, .intro h1 .last { color: var(--plum); }
+      .intro h1 .highlight {
+        justify-self: center;
+        padding: 4px 12px;
+        border-radius: 10px;
+        background: linear-gradient(105deg, #e91082, #c31691);
+        color: #fff;
+        transform: rotate(-1deg);
+      }
+      .subtitle {
+        margin-top: 12px;
+        text-align: center;
+        font-size: 16px;
+      }
+      .subtitle strong { font-weight: 700; }
+      .hero-image {
+        width: 87%;
+        margin: 18px auto 0;
+        border-radius: 16px;
+      }
+      .black-friday {
+        display: inline-block;
+        margin: 0 auto 12px;
+        padding: 5px 13px;
+        border-radius: 5px;
+        background: linear-gradient(110deg, #bf168c, #e10d7e);
+        color: #fff;
+        font-family: var(--font-heading);
+        font-size: 18px;
+        font-weight: 800;
+        letter-spacing: .015em;
+        box-shadow: 0 4px 12px rgba(153, 26, 143, .2);
+      }
+      .sale { text-align: center; }
+      .cta {
+        display: block;
+        width: 100%;
+        min-height: 56px;
+        padding: 16px 18px;
+        border-radius: 16px;
+        background: linear-gradient(110deg, #e91082, #ca168e);
+        color: #fff;
+        text-align: center;
+        text-decoration: none;
+        font-family: var(--font-heading);
+        font-size: 16px;
+        font-weight: 800;
+        box-shadow: 0 5px 0 rgba(120, 18, 112, .2);
+        transition: background .18s ease, transform .18s ease;
+      }
+      .cta:hover { background: linear-gradient(110deg, #8d218f, #5c176e); transform: translateY(-1px); }
+      .section-title { margin-bottom: 18px; text-align: center; }
+      .testimonials { display: grid; gap: 12px; }
+      .quote {
+        display: grid;
+        grid-template-columns: 70px 1fr;
+        gap: 13px;
+        align-items: start;
+        padding: 15px;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        background: rgba(255, 255, 255, .76);
+        box-shadow: 0 4px 14px rgba(67, 16, 91, .06);
+      }
+      .quote img {
+        width: 70px;
+        height: 82px;
+        border-radius: 12px;
+        object-fit: cover;
+      }
+      .quote p { color: #45334a; font-size: 14px; }
+      .quote .name { margin-top: 8px; color: var(--purple); font-weight: 700; }
+      .quote .date { color: #8b897f; font-size: 12px; }
+      .price-card {
+        margin: 12px 0 16px;
+        padding: 17px 20px;
+        border: 1px solid rgba(146, 39, 157, .22);
+        border-radius: 18px;
+        background: rgba(220, 164, 225, .16);
+        text-align: center;
+      }
+      .price-card .old { color: var(--magenta); font-size: 15px; font-weight: 700; }
+      .price-row {
+        display: flex;
+        justify-content: center;
+        align-items: baseline;
+        gap: 8px;
+        margin-top: 2px;
+      }
+      .discount {
+        padding: 3px 7px;
+        border-radius: 6px;
+        background: var(--purple);
+        color: #fff;
+        font-size: 12px;
+        font-weight: 800;
+      }
+      .value { color: var(--plum); font-family: var(--font-heading); font-size: 38px; font-weight: 800; }
+      .cash { color: #705777; font-size: 14px; }
+      .limited { margin-top: 9px; color: var(--purple); font-size: 12px; font-weight: 800; letter-spacing: .06em; }
+      .includes-image { width: 100%; margin: 4px auto 14px; border-radius: 12px; }
+      .benefits { display: grid; gap: 12px; padding: 0; list-style: none; }
+      .benefits li { padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255, 255, 255, .72); line-height: 1.55; }
+      .benefits strong { font-weight: 700; }
+      .teacher-image {
+        width: min(100%, 440px);
+        margin: 16px auto;
+        border-radius: 14px;
+      }
+      .audience-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+      .audience-card { display: grid; min-height: 88px; place-items: center; padding: 14px; border: 1px solid rgba(146, 39, 157, .24); border-radius: 14px; background: rgba(220, 164, 225, .13); color: var(--plum); text-align: center; font-weight: 600; }
+      .alert {
+        padding: 16px;
+        border: 1px solid #e9c9eb;
+        border-radius: 14px;
+        background: #f9eefa;
+        text-align: center;
+      }
+      .conditions { display: grid; gap: 8px; margin: 16px 0 20px; text-align: center; }
+      .conditions strong { color: var(--purple); }
+      .teacher-copy { display: grid; gap: 12px; }
+      .teacher-copy strong { font-weight: 700; }
+      .closing { margin-bottom: 0; }
+      .footer-note { margin-top: 22px; color: #8c6e91; text-align: center; font-size: 11px; }
+
+      @media (max-width: 420px) {
+        .page { width: min(100% - 24px, 544px); padding-top: 16px; }
+        .brand { margin-bottom: 16px; }
+        .quote { grid-template-columns: 58px 1fr; gap: 10px; padding: 12px; }
+        .quote img { width: 58px; height: 72px; }
+        .quote p { font-size: 13px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header class="brand">
+        <div class="brand-logo" aria-label="Reto de Pilates en Casa 50+">
+          <span class="brand-kicker">reto</span>
+          <span class="brand-name">PILATES</span>
+          <span class="brand-sub">EN CASA</span>
+          <span class="brand-age">50+</span>
+        </div>
+      </header>
+
+      <section class="intro">
+        <h1>
+          <span class="first">ALIVIA EL DOLOR Y</span>
+          <span class="highlight">BAJA HASTA 6 KG</span>
+          <span class="last">EN SOLO 20 DÍAS</span>
+        </h1>
+        <p class="subtitle">Reto de <strong>pilates en casa</strong> para mujeres <strong>mayores de 50 años</strong></p>
+        <img
+          class="hero-image"
+          src="assets/dia-01.png"
+          alt="Antes y después de una participante del reto de pilates en casa"
+        />
+      </section>
+
+      <section class="sale">
+        <p class="black-friday">🎁 BLACK FRIDAY 🎁</p>
+        <a class="cta" href="https://pay.hotmart.com/G108736191M?checkoutMode=10&amp;bid=1796068878314">HAZ CLIC AQUÍ PARA PARTICIPAR</a>
+      </section>
+
+      <section>
+        <h2 class="section-title">Esto dicen nuestras alumnas:</h2>
+        <div class="testimonials">
+          <article class="quote">
+            <img src="assets/depoimento-camila.jpg" alt="Alumna Camila" />
+            <div>
+              <p>“Me encantaron las clases: son fáciles y funcionan muy bien. La instructora es excelente; se me quitó el dolor de ciática.”</p>
+              <p class="name">Camila.kashioto</p>
+              <p class="date">10/04/2025 · ★★★★★</p>
+            </div>
+          </article>
+          <article class="quote">
+            <img src="assets/depoimento-barbara.jpg" alt="Alumna Bárbara" />
+            <div>
+              <p>“Tengo 62 años y tenía un dolor de espalda terrible. En una semana se me quitó y bajé 4 kg.”</p>
+              <p class="name">Barbara_89</p>
+              <p class="date">02/05/2025 · ★★★★★</p>
+            </div>
+          </article>
+          <article class="quote">
+            <img src="assets/depoimento-marcinha.jpg" alt="Alumna Marcinha" />
+            <div>
+              <p>“Quiero agradecerle a la instructora. Tengo 65 años, artrosis, hernia de disco y dolor de rodilla. También bajé 3 kg; en una semana me siento como otra mujer.”</p>
+              <p class="name">Marcinha.rocha</p>
+              <p class="date">29/08/2025 · ★★★★★</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="sale">
+        <p class="black-friday">🎁 BLACK FRIDAY 🎁</p>
+        <div class="price-card">
+          <div class="price-row">
+            <span class="value">US$6.99</span>
+          </div>
+          <p class="cash">en un solo pago</p>
+          <p class="limited">OFERTA: ÚLTIMOS LUGARES</p>
+        </div>
+        <a class="cta" href="https://pay.hotmart.com/G108736191M?checkoutMode=10&amp;bid=1796068878314">HAZ CLIC AQUÍ PARA PARTICIPAR</a>
+      </section>
+
+      <section>
+        <h2 class="section-title">Esto es todo lo que recibirás:</h2>
+        <ul class="benefits">
+          <li>✅ <strong>5 clases de pilates grabadas</strong> para que puedas tomarlas cuando quieras durante 12 meses.</li>
+          <li>✅ <strong>Grupo de apoyo</strong> y motivación por WhatsApp.</li>
+          <li>✅ <strong>Guía de compras</strong> para saber qué comprar y cómo ahorrar en el súper.</li>
+        </ul>
+      </section>
+
+      <section class="sale">
+        <p class="black-friday">🎁 BLACK FRIDAY 🎁</p>
+        <a class="cta" href="https://pay.hotmart.com/G108736191M?checkoutMode=10&amp;bid=1796068878314">HAZ CLIC AQUÍ PARA PARTICIPAR</a>
+      </section>
+
+      <section>
+        <h2 class="section-title">Este reto de pilates en casa 50+ es para ti si...</h2>
+        <div class="audience-grid">
+          <div class="audience-card">Quieres aliviar los dolores del cuerpo</div>
+          <div class="audience-card">Te gustaría bajar de peso rápido</div>
+          <div class="audience-card">Buscas reducir la grasa abdominal</div>
+          <div class="audience-card">Quieres mejorar tu calidad de vida</div>
+          <div class="audience-card">Quieres recuperar fuerza y fortalecer tu cuerpo</div>
+          <div class="audience-card">Te gustaría tener más energía y vitalidad</div>
+        </div>
+        <div class="alert">
+          <p>El pilates en casa es <strong>100 % seguro</strong> y <strong>los médicos lo recomiendan</strong> para el tratamiento de todas las afecciones, especialmente:</p>
+        </div>
+        <div class="conditions">
+          <p><strong>1 — Dolores de espalda, zona lumbar y cuello;</strong></p>
+          <p><strong>2 — Hernia de disco y osteofitos (picos de loro);</strong></p>
+          <p><strong>3 — Dolor de rodillas, cadera y hombros;</strong></p>
+          <p><strong>4 — Osteoporosis, artritis y osteoartritis;</strong></p>
+          <p><strong>5 — Fibromialgia.</strong></p>
+        </div>
+      </section>
+
+      <section class="sale">
+        <p class="black-friday">🎁 BLACK FRIDAY 🎁</p>
+        <div class="price-card">
+          <div class="price-row"><span class="value">US$6.99</span></div>
+          <p class="cash">en un solo pago</p>
+          <p class="limited">OFERTA: ÚLTIMOS LUGARES</p>
+        </div>
+        <a class="cta" href="https://pay.hotmart.com/G108736191M?checkoutMode=10&amp;bid=1796068878314">HAZ CLIC AQUÍ PARA PARTICIPAR</a>
+      </section>
+
+      <section>
+        <h2 class="section-title">Conoce a tu instructora</h2>
+        <img
+          class="teacher-image"
+          src="assets/lays-trancoso.png"
+          alt="Instructora Lays Trancoso"
+        />
+        <div class="teacher-copy">
+          <p>Me llamo Lays Trancoso, soy profesional de la educación física e <strong>instructora de pilates certificada desde hace más de 7 años.</strong></p>
+          <p>He ayudado a más de <strong>20 mil mujeres mayores de 50 años</strong> a recuperar fuerza muscular, mejorar su calidad de vida y aliviar el dolor.</p>
+          <p>Soy reconocida como una de las <strong>principales referentes del pilates en casa en Brasil.</strong></p>
+        </div>
+      </section>
+
+      <section class="sale closing">
+        <p class="black-friday">🎁 BLACK FRIDAY 🎁</p>
+        <div class="price-card">
+          <div class="price-row"><span class="value">US$6.99</span></div>
+          <p class="cash">en un solo pago</p>
+          <p class="limited">OFERTA: ÚLTIMOS LUGARES</p>
+        </div>
+        <a class="cta" href="https://pay.hotmart.com/G108736191M?checkoutMode=10&amp;bid=1796068878314">HAZ CLIC AQUÍ PARA PARTICIPAR</a>
+      </section>
+      <p class="footer-note">Reto 50+ BIO</p>
+    </main>
+  </body>
+</html>
